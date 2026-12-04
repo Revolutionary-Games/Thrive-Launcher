@@ -734,4 +734,56 @@ V log záznamech Launcheru bude uvedeno více informací.</value>
   <data name="PaginationPrevious" xml:space="preserve">
     <value>Minulý</value>
   </data>
+  <data name="DevCenterConnectFailureTitle" xml:space="preserve">
+    <value>Připojení k ThriveDevCenter selhalo</value>
+  </data>
+  <data name="LoginToSeeThisContent" xml:space="preserve">
+    <value>Přihlašte se do ThriveDevCenter abyste viděli tento obsah</value>
+  </data>
+  <data name="BuildOfTheDayAbbreviation" xml:space="preserve">
+    <value>BOTD</value>
+  </data>
+  <data name="ExtractError" xml:space="preserve">
+    <value>Extrakce archivu selhalo kvůli chybě: {0}</value>
+  </data>
+  <data name="FoundDevBuildToPlayDescription" xml:space="preserve">
+    <value>Popis buildu:
+{0}</value>
+  </data>
+  <data name="RehydrationFailed" xml:space="preserve">
+    <value>Rehydratace selhala kvůli chybě: {0}</value>
+  </data>
+  <data name="RehydrationStarting" xml:space="preserve">
+    <value>Tohle je dehydrovaný build. Rehydratování.</value>
+  </data>
+  <data name="CopyLogWindowToClipboardToolTip" xml:space="preserve">
+    <value>Kopírovat herní výstup do schránky</value>
+  </data>
+  <data name="ReportDeleteInfo" xml:space="preserve">
+    <value>Zde můžete smazat vaše hlášení:</value>
+  </data>
+  <data name="AutoUpdateError" xml:space="preserve">
+    <value>Chyba auto-updatu</value>
+  </data>
+  <data name="RetryingAutoUpdate" xml:space="preserve">
+    <value>Opakování auto-updatu...</value>
+  </data>
+  <data name="LauncherOptionShowAllBetaVersions" xml:space="preserve">
+    <value>Zobrazit všechny existující beta verze Thrivu</value>
+  </data>
+  <data name="LauncherOptionAutoRestartThrive" xml:space="preserve">
+    <value>Automaticky restartovat Thrive při selhání spuštění</value>
+  </data>
+  <data name="ForgetLastPlayedVersion" xml:space="preserve">
+    <value>Zapomenout poslední hranou verzi</value>
+  </data>
+  <data name="FileSystemErrorTitle" xml:space="preserve">
+    <value>Chyba přístupu složky</value>
+  </data>
+  <data name="UseLibgccPreload" xml:space="preserve">
+    <value>Použíjte LD_PRELOAD pro libgcc</value>
+  </data>
+  <data name="LibgccCustomPath" xml:space="preserve">
+    <value>Vlastní libgcc cesta (pro auto detekci nechte prázdné):</value>
+  </data>
 </root>

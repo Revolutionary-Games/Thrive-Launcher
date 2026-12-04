@@ -313,4 +313,85 @@
   <data name="ClearTemporaryLocation" xml:space="preserve">
     <value>Vymazať VŠETKY súbory vo dočasnom priečinku. Môže vymazať aj non-Thrive súbory ak existujú!</value>
   </data>
+  <data name="ClearDehydratedLocation" xml:space="preserve">
+    <value>Vymazať všetky súbory vo DevBuild dehydrovanom cache priečinku. Ak je lokalita non-predvolená, môžu existovať non-Thrive súbory vo priečinku ktoré budú tiež vymazané.</value>
+  </data>
+  <data name="ClearFolder" xml:space="preserve">
+    <value>Zmazať</value>
+  </data>
+  <data name="DevBuildsCachePathDisplay" xml:space="preserve">
+    <value>DevBuildové súborové cache:</value>
+  </data>
+  <data name="SelectDevBuildCacheLocation" xml:space="preserve">
+    <value>Vyberte Cache Lokáciu</value>
+  </data>
+  <data name="ResetCacheLocation" xml:space="preserve">
+    <value>Resetovať Cache Lokáciu</value>
+  </data>
+  <data name="CacheSizeDisplay" xml:space="preserve">
+    <value>Veľkosť cache:</value>
+  </data>
+  <data name="DevCenterConnectionDialogTitle" xml:space="preserve">
+    <value>ThriveDevCenter Pripojenie</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ConnectionInfoTab" xml:space="preserve">
+    <value>Informácie</value>
+  </data>
+  <data name="ConnectedAsUserDisplay" xml:space="preserve">
+    <value>Pripojení ako:</value>
+  </data>
+  <data name="YouAreDeveloperInfo" xml:space="preserve">
+    <value>Vy ste vývojár</value>
+  </data>
+  <data name="YouAreASupporter" xml:space="preserve">
+    <value>Ďakujeme vám za vašu podporu!</value>
+  </data>
+  <data name="BuildTypeSelectionBOTD" xml:space="preserve">
+    <value>Build of the day (BOTD), odporúčané</value>
+  </data>
+  <data name="BuildTypeSelectionLatest" xml:space="preserve">
+    <value>Najnovšie (často sa náhodne mení lebo toto je doslova verzia zo najnovšieho odoslania kódu)</value>
+  </data>
+  <data name="BuildTypeSelectionManual" xml:space="preserve">
+    <value>Manuálne vybraté vo "Špecifická Verzia" okne</value>
+  </data>
+  <data name="LogoutButton" xml:space="preserve">
+    <value>Odhlásiť sa</value>
+  </data>
+  <data name="DevCenterConnectionExplanation" xml:space="preserve">
+    <value>Tu môžete spojiť spúšťač zo ThriveDevCenter aby ste mali prístup ku DevBuildom a iným funkciám</value>
+  </data>
+  <data name="ConnectionInstructionsWikiPrompt" xml:space="preserve">
+    <value>Inštrukcie sú na našej Wiki</value>
+  </data>
+  <data name="ConnectionInstructionsGetLinkCode" xml:space="preserve">
+    <value>Dostať kód na linku</value>
+  </data>
+  <data name="ConnectionKeyPlaceholder" xml:space="preserve">
+    <value>Kód na linku</value>
+  </data>
+  <data name="ConnectButton" xml:space="preserve">
+    <value>Pripojiť</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>Prihlásiť sa</value>
+  </data>
+  <data name="ConfirmButton" xml:space="preserve">
+    <value>Potvrdiť</value>
+  </data>
+  <data name="SpecificBuildTab" xml:space="preserve">
+    <value>Špecifická Verzia</value>
+  </data>
+  <data name="ManuallyEnteredHashDisplay" xml:space="preserve">
+    <value>Manuálne zadaný hash:</value>
+  </data>
+  <data name="EnterBuildHashPlaceholder" xml:space="preserve">
+    <value>Zadajte hash verzie (odoslanie kódu)</value>
+  </data>
+  <data name="SelectButton" xml:space="preserve">
+    <value>Vybrať</value>
+  </data>
 </root>

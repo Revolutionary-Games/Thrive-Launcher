@@ -62,7 +62,7 @@
     <value>Здравей,</value>
   </data>
   <data name="ExternalLinkPatreon" xml:space="preserve">
-    <value>Страница в „Patreon“</value>
+    <value>Patreon</value>
   </data>
   <data name="DevelopmentFeedTitle" xml:space="preserve">
     <value>ЧАСТЕН ФОРУМ</value>
@@ -95,7 +95,7 @@
     <value>Добре</value>
   </data>
   <data name="YouAreASupporter" xml:space="preserve">
-    <value>Благодарим за Вашата поддръжка!</value>
+    <value>Благодарим за вашата поддръжка!</value>
   </data>
   <data name="SelectButton" xml:space="preserve">
     <value>Избиране</value>
@@ -152,7 +152,7 @@
     <value>Вътрешна грешка</value>
   </data>
   <data name="ConnectedSupporterGreeting" xml:space="preserve">
-    <value>Благодарим Ви,</value>
+    <value>Благодарим ви,</value>
   </data>
   <data name="PerformImport" xml:space="preserve">
     <value>Импортиране</value>
@@ -176,7 +176,7 @@
     <value>Забравяне на последната стартирана версия</value>
   </data>
   <data name="SettingsImportOldExplanation" xml:space="preserve">
-    <value>Намерени са настройки от предишна версия на стартиращата програма. Препоръчително е да ги импортирате. Ако не го направите, настройките, старите версии на „Thrive“ и запазеният кеш ще бъдат изтрити.</value>
+    <value>Намерени са настройки от предишна версия на стартиращата програма. Препоръчително е да ги импортирате. Ако не го направите, настройките, старите версии на Thrive и запазеният кеш ще бъдат изтрити.</value>
   </data>
   <data name="SettingsImportOldTitle" xml:space="preserve">
     <value>Импортиране на предишните настройки?</value>
@@ -200,7 +200,7 @@
     <value>Уеб съдържанието е изключено</value>
   </data>
   <data name="LinksPopupTitle" xml:space="preserve">
-    <value>Връзки на „Revolutionary Games“</value>
+    <value>Връзки на Revolutionary Games</value>
   </data>
   <data name="ExternalLinkMainWebsite" xml:space="preserve">
     <value>Официален сайт</value>
@@ -218,46 +218,46 @@
     <value>Център за разработка</value>
   </data>
   <data name="ExternalLinkDonate" xml:space="preserve">
-    <value>Страница за дарения</value>
+    <value>Дарения</value>
   </data>
   <data name="ExternalLinkDiscordServer" xml:space="preserve">
-    <value>Сървър в „Discord“</value>
+    <value>Сървър в Discord</value>
   </data>
   <data name="ExternalLinkFanWiki" xml:space="preserve">
     <value>Обществена Уикипедия</value>
   </data>
   <data name="ExternalLinkLauncherGithub" xml:space="preserve">
-    <value>Стартиращата програма в „Github“</value>
+    <value>Стартиращата програма в Github</value>
   </data>
   <data name="ExternalLinkThriveSteam" xml:space="preserve">
-    <value>„Thrive“ в „Steam“</value>
+    <value>Thrive в Steam</value>
   </data>
   <data name="ExternalLinkThriveItch" xml:space="preserve">
-    <value>„Thrive“ в „itch.io“</value>
+    <value>Thrive в itch.io</value>
   </data>
   <data name="ExternalLinkThriveGithub" xml:space="preserve">
-    <value>„Thrive“ в „Github“</value>
+    <value>Thrive в Github</value>
   </data>
   <data name="ExternalLinkYouTubeChannel" xml:space="preserve">
-    <value>Канал в „YouTube“</value>
+    <value>Канал в YouTube</value>
   </data>
   <data name="ExternalLinkSubreddit" xml:space="preserve">
-    <value>Общност в „Reddit“</value>
+    <value>Общност в Reddit</value>
   </data>
   <data name="ExternalLinkFacebookPage" xml:space="preserve">
-    <value>Страница в „Facebook“</value>
+    <value>Страница в Facebook</value>
   </data>
   <data name="ThriveOptions" xml:space="preserve">
-    <value>Настройки на играта</value>
+    <value>Игра</value>
   </data>
   <data name="LauncherOptions" xml:space="preserve">
-    <value>Настройки на стартиращата програма</value>
+    <value>Стартираща програма</value>
   </data>
   <data name="LaunchOptionsTitle" xml:space="preserve">
     <value>При стартиране</value>
   </data>
   <data name="LaunchOptionDisableVideos" xml:space="preserve">
-    <value>Принудително изключване на видеоклиповете</value>
+    <value>Изключване на всички видеоклипове в играта</value>
   </data>
   <data name="LauncherOptionWebFeeds" xml:space="preserve">
     <value>Включване на уеб емисиите</value>
@@ -272,7 +272,7 @@
     <value>Затваряне на стартиращата програма след започване на играта</value>
   </data>
   <data name="LauncherOptionCloseAfterPlaying" xml:space="preserve">
-    <value>Затваряне на стартиращата програма след излизане от играта (ако няма грешки)</value>
+    <value>Затваряне на стартиращата програма след излизане от играта, ако няма грешки</value>
   </data>
   <data name="LauncherOptionHideOnPlay" xml:space="preserve">
     <value>Скриване на стартиращата програма след натискане на бутона „Старт“</value>
@@ -323,7 +323,7 @@
     <value>Лицензи на стартиращата програма</value>
   </data>
   <data name="MainWindowTitle" xml:space="preserve">
-    <value>Стартираща програма на „Thrive“</value>
+    <value>Стартираща програма на Thrive</value>
   </data>
   <data name="OpenLogsFolderButton" xml:space="preserve">
     <value>Дневници</value>
@@ -458,7 +458,7 @@
     <value>Ръчно въведен хеш:</value>
   </data>
   <data name="ThriveInstallFolderNotFound" xml:space="preserve">
-    <value>Папката на „Thrive“ не съществува.</value>
+    <value>Папката на Thrive не съществува.</value>
   </data>
   <data name="AllSigningKeysExpiredTitle" xml:space="preserve">
     <value>Всички сертификати са изтекли</value>
@@ -516,7 +516,7 @@
     <value>Кеш на тестовите версии:</value>
   </data>
   <data name="LauncherOptionAutoUpdateAlternativeMode" xml:space="preserve">
-    <value>Използване на алтернативен начин за стартиране на автоматичното обновяване (ако стандартния начин е неуспешен)</value>
+    <value>Използване на алтернативен начин за стартиране на автоматичното обновяване, ако стандартният начин е неуспешен</value>
   </data>
   <data name="TemporaryFolderAutoClearNotice" xml:space="preserve">
     <value>Всички стари файлове ще бъдат изтрити от папката за временни файлове след рестартиране на стартиращата програма.</value>
@@ -537,10 +537,10 @@
     <value>Важно: Промяната на местоположението няма да премести или изтрие съществуващите файлове</value>
   </data>
   <data name="LatoLicenseTitle" xml:space="preserve">
-    <value>Lato.ttf (Авторско право (c) 2010-2011, tyPoland Lukasz Dziedzic с запазено наименование на шрифта „Lato“), лицензиран с OFL:</value>
+    <value>Lato.ttf (Авторско право (c) 2010-2011, tyPoland Lukasz Dziedzic с запазено наименование на шрифта Lato), лицензиран с OFL:</value>
   </data>
   <data name="RobotoLicenseTitle" xml:space="preserve">
-    <value>Стартиращата програма използва шрифта „Roboto“, лицензиран с:</value>
+    <value>Стартиращата програма използва шрифта Roboto, лицензиран с:</value>
   </data>
   <data name="AllSigningKeysExpired" xml:space="preserve">
     <value>Всички сертификати на стартиращата програма са изтекли. Това означава, че версията, която използвате, е остаряла. Моля, изтеглете и инсталирайте последната версия.</value>
@@ -561,7 +561,7 @@
     <value>Електронна поща:</value>
   </data>
   <data name="MissingThriveFolderError" xml:space="preserve">
-    <value>Папката на „Thrive“ трябва да е в „{0}“, но не съществува</value>
+    <value>Папката на Thrive трябва да е в „{0}“, но не съществува</value>
   </data>
   <data name="CrashReportEmailFieldPlaceholder" xml:space="preserve">
     <value>Електронна поща (незадължително)</value>
@@ -576,7 +576,7 @@
     <value>Повторен опит</value>
   </data>
   <data name="NoCompatibleVersionsFoundTitle" xml:space="preserve">
-    <value>Няма намерени съвместими версии на „Thrive“</value>
+    <value>Няма намерени съвместими версии на Thrive</value>
   </data>
   <data name="DeleteErrorExplanation" xml:space="preserve">
     <value>Изтриването на данните в „{0}“ е неуспешно поради: {1}</value>
@@ -609,13 +609,13 @@
     <value>Моля, първо, въведете кода за връзка</value>
   </data>
   <data name="PlayingTitle" xml:space="preserve">
-    <value>Стартиране на версия {0}</value>
+    <value>Стартиране на {0}</value>
   </data>
   <data name="ExtractingStateItemProgress" xml:space="preserve">
     <value>Разархивиране на {0}. Процесът може да отнеме известно време, моля, изчакайте.</value>
   </data>
   <data name="ThriveIsStarting" xml:space="preserve">
-    <value>Стартиране на „Thrive“. Изходни данни от дневника (не са в реално време):</value>
+    <value>Стартиране на Thrive. Изходни данни от дневника (не са в реално време):</value>
   </data>
   <data name="CopyLogWindowToClipboardToolTip" xml:space="preserve">
     <value>Копиране на изходните данни в клипборда</value>
@@ -642,6 +642,36 @@
     <value>Проверяване на жетоните в Центъра за разработка</value>
   </data>
   <data name="CannotPlayThriveTitle" xml:space="preserve">
-    <value>„Thrive“ не може да бъде стартирана</value>
+    <value>Thrive не може да бъде стартирана</value>
+  </data>
+  <data name="ExternalLinkXFeed" xml:space="preserve">
+    <value>X (бивш Twitter)</value>
+  </data>
+  <data name="ExternalLinkBluesky" xml:space="preserve">
+    <value>Bluesky</value>
+  </data>
+  <data name="ExternalLinkInstagram" xml:space="preserve">
+    <value>Instagram</value>
+  </data>
+  <data name="ExternalLinkMastodon" xml:space="preserve">
+    <value>Mastodon</value>
+  </data>
+  <data name="ExternalLinkThreads" xml:space="preserve">
+    <value>Threads</value>
+  </data>
+  <data name="LaunchOptionDisableMods" xml:space="preserve">
+    <value>Изключване на всички модификации</value>
+  </data>
+  <data name="GpuSelectionLabel" xml:space="preserve">
+    <value>Графична карта:</value>
+  </data>
+  <data name="ThriveCurrentlyRunning" xml:space="preserve">
+    <value>Thrive вече е стартирана, моля, затворете играта и опитайте отново</value>
+  </data>
+  <data name="NoVersionSelected" xml:space="preserve">
+    <value>Моля, изберете версия на Thrive от падащото меню до бутона „Старт“ и опитайте отново</value>
+  </data>
+  <data name="ReportCrashButton" xml:space="preserve">
+    <value>Докладване на срив</value>
   </data>
 </root>
