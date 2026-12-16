@@ -2,11 +2,11 @@ version: 1
 
 jobs:
   test:
-    image: thrive/launcher:v7
+    image: thrive/launcher:v8
     cache:
       loadFrom:
-        - v6-{Branch}-build
-      writeTo: v6-{Branch}-build
+        - v7-{Branch}-build
+      writeTo: v7-{Branch}-build
       system:
         /root/.nuget: v3-nuget
     steps:
@@ -19,11 +19,11 @@ jobs:
           name: Test
           command: dotnet test
   lint:
-    image: thrive/launcher:v7
+    image: thrive/launcher:v8
     cache:
       loadFrom:
-        - v6-{Branch}-build
-      writeTo: v6-{Branch}-build
+        - v7-{Branch}-build
+      writeTo: v7-{Branch}-build
       system:
         /root/.nuget: v3-nuget
     steps:
