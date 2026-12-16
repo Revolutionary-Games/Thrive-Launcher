@@ -1,4 +1,4 @@
-FROM almalinux:9
+FROM almalinux:10
 
 # This is downloaded by ../ContainerTool.cs so that needs to be updated if the base image above is updated
 COPY packages-microsoft-prod.rpm /packages-microsoft-prod.rpm

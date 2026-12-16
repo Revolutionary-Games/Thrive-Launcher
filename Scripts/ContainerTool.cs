@@ -16,7 +16,7 @@ public class ContainerTool : ContainerToolBase<Program.ContainerOptions>
     ///   curl in the container. This has to be updated when the base image is updated.
     /// </summary>
     private const string CentOsDotnetInstallerDownload =
-        "https://packages.microsoft.com/config/centos/7/packages-microsoft-prod.rpm";
+        "https://packages.microsoft.com/config/centos/10/packages-microsoft-prod.rpm";
 
     public ContainerTool(Program.ContainerOptions options) : base(options)
     {
@@ -54,7 +54,7 @@ public class ContainerTool : ContainerToolBase<Program.ContainerOptions>
     protected override IEnumerable<string> ImagesToPullIfTheyAreOld()
     {
         if (Options.Image == ImageType.ReleaseBuilder)
-            yield return "almalinux:9";
+            yield return "almalinux:10";
     }
 
     protected override async Task<string?> Build(string buildType, string? targetToStopAt, string? tag,
