@@ -575,4 +575,472 @@ I log del launcher contengono ulteriori informazioni.</value>
   <data name="OutdatedLauncherTypeCannotUpdate" xml:space="preserve">
     <value>Stai utilizzando un tipo di launcher che non può auto-aggiornarsi. Se preferisci avere aggiornamenti automatici in futuro, installa una variante del launcher che ha capacità di auto-aggiornamento.</value>
   </data>
+  <data name="GpuSelectionLabel" xml:space="preserve">
+    <value>Scheda grafica (GPU) utilizzata da Thrive;</value>
+  </data>
+  <data name="GpuSelectionExplanation" xml:space="preserve">
+    <value>Utilizzalo se Thrive gira lento perché ha selzionato la scheda grafica errata (per esempio, una GPU integrata invece di una dedicata). Non ha effetto quando la modalità OpenGL è forzata.</value>
+  </data>
+  <data name="GpuSelectionAutomatic" xml:space="preserve">
+    <value>Automatico (il gioco decide)</value>
+  </data>
+  <data name="GpuSelectionOpenGlFallback" xml:space="preserve">
+    <value>Dispositivo OpenGL (Vulkan non è disponibile)</value>
+  </data>
+  <data name="GpuSelectionDeviceFormat" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="GpuSelectionNotDetected" xml:space="preserve">
+    <value>{0} (attualmente non individuato)</value>
+  </data>
+  <data name="GpuTypeDiscrete" xml:space="preserve">
+    <value>dedicato </value>
+  </data>
+  <data name="GpuTypeIntegrated" xml:space="preserve">
+    <value>integrato</value>
+  </data>
+  <data name="GpuTypeVirtual" xml:space="preserve">
+    <value>virtuale</value>
+  </data>
+  <data name="GpuTypeCpu" xml:space="preserve">
+    <value>software</value>
+  </data>
+  <data name="GpuTypeOther" xml:space="preserve">
+    <value>altro</value>
+  </data>
+  <data name="PaginationNext" xml:space="preserve">
+    <value>Prossimo</value>
+  </data>
+  <data name="PaginationPrevious" xml:space="preserve">
+    <value>Precedente </value>
+  </data>
+  <data name="ErrorSuggestionForMissingDll" xml:space="preserve">
+    <value>Il codice di uscita può indicare la mancanza di un file DLL richiesto. Potrebbe essere Visual C++ Redistributable 2019,  del quale puoi scaricare un installer da: https://aka.ms/vs/17/release/vc_redist.x64.exe per installarlo/ripararlo. Puoi anche provare  a eseguire Thrive.exe manualmente poiché potrebbe mostrare un errore di dialogo col file DLL mancante. Dovresti controllare di avere tutti gli aggiornamenti Windows installati. Se tutto ciò non ti aiuta contattaci per ulteriore assistenza.</value>
+  </data>
+  <data name="OutdatedLauncherUpdateHasBeenAvailable" xml:space="preserve">
+    <value>Il tipo di launcher che stai utilizzando dovrebbe supportare l'aggiornamento automatico, ma per qualche motivo non ha funzionato e l'ultima versione del launcher è disponibile già da un po'. Controlla di non aver disattivato l'aggiornamento automatico di Thrive.</value>
+  </data>
+  <data name="OutdatedLauncherUpdateDisabledByUser" xml:space="preserve">
+    <value>Il tipo di launcher che stai utilizzando supporta l'aggiornamento automatico, tuttavia al momento l'aggiornamento automatico è disattivato tramite le impostazioni del launcher o un flag da riga di comando.</value>
+  </data>
+  <data name="OutdatedLauncherTypeHasNoUpdateFile" xml:space="preserve">
+    <value>Errore: nessun file di aggiornamento trovato per questo tipo di launcher. Questo non dovrebbe succedere. Per favore prova di nuovo più tardi e se il problema persiste, per favore faccelo sapere.</value>
+  </data>
+  <data name="DevCenterConnectFailureForbidden" xml:space="preserve">
+    <value>La connessione a ThriveDevCenter non è riuscita. Il server ha risposto con un errore di accesso negato. Ciò significa che la nostra chiave di connessione non è più valida. Questo può verificarsi se la connessione è stata scollegata tramite l'interfaccia web o se il tuo account è stato sospeso. Consulta il link qui sotto per verificare lo stato delle connessioni del tuo account.</value>
+  </data>
+  <data name="DevCenterConnectFailureConnection" xml:space="preserve">
+    <value>La connessione a ThriveDevCenter non è riuscita. Riprova, poiché ThriveDevCenter potrebbe essere stato temporaneamente non disponibile. Dovresti anche controllare la tua connessione a internet. Puoi usare il link qui sotto per visitare il DevCenter e vedere se il tuo browser riesce a connettersi. Riprova più tardi e, se il problema persiste per più di qualche minuto, segnalalo.</value>
+  </data>
+  <data name="DevCenterConnectFailureUnknown" xml:space="preserve">
+    <value>La connessione a ThriveDevCenter non è riuscita. Il server ha risposto con un errore sconosciuto oppure si è verificato un errore durante la gestione della risposta. Riprova più tardi e, se il problema persiste, segnalalo. Puoi controllare tramite il link qui sotto se dal lato di ThriveDevCenter sembra tutto a posto.</value>
+  </data>
+  <data name="CheckDevCenterTokensLink" xml:space="preserve">
+    <value>Controlla i tokens sul ThriveDevCenter</value>
+  </data>
+  <data name="RetryExistingConnection" xml:space="preserve">
+    <value>Riprova la connessione esistente </value>
+  </data>
+  <data name="EnterDevCenterConnectionCode" xml:space="preserve">
+    <value>Per favore inserisci prima un codice di connessione al ThriveDevCenter nella casella d’inserimento </value>
+  </data>
+  <data name="DevCenterConnectAttemptError" xml:space="preserve">
+    <value>Errore durante il controllo del codice di connessione al ThriveDevCenter. Per favore verifica di averlo inserito correttamente e che non sia scaduto. Informazioni extra: {0}</value>
+  </data>
+  <data name="ConfirmValidLink" xml:space="preserve">
+    <value>Il codice è valido. Per favore conferma la concessione al seguente account: </value>
+  </data>
+  <data name="LinkFormingFailedError" xml:space="preserve">
+    <value>Non è stato possibile creare il collegamento, per favore controlla nuovamente il codice </value>
+  </data>
+  <data name="LoginToSeeThisContent" xml:space="preserve">
+    <value>Accedi al ThriveDevCenter per vedere questo contenuto</value>
+  </data>
+  <data name="BuildOfTheDayAbbreviation" xml:space="preserve">
+    <value>BOTD</value>
+  </data>
+  <data name="BuildDescriptionLabelShort" xml:space="preserve">
+    <value>descrizione:</value>
+  </data>
+  <data name="CannotPlayThriveTitle" xml:space="preserve">
+    <value>Impossibile avviare Thrive</value>
+  </data>
+  <data name="ThriveCurrentlyRunning" xml:space="preserve">
+    <value>Thrive è già stato avviato, per favore chiudilo e prova di nuovo</value>
+  </data>
+  <data name="NoVersionSelected" xml:space="preserve">
+    <value>Per favore seleziona una versione di Thrive nel menu a tendina di fianco al pulsante di avvio del gioco e prova di nuovo</value>
+  </data>
+  <data name="PlayingTitle" xml:space="preserve">
+    <value>Giocando {0}</value>
+  </data>
+  <data name="GettingDevBuildInfoMessage" xml:space="preserve">
+    <value>Recupero delle informazioni riguardo la DevBuild selezionata del tipo {0} in corso per giocare…</value>
+  </data>
+  <data name="ErrorGettingDevBuild" xml:space="preserve">
+    <value>Errore: impossibile trovare la DevBuild del tipo specificato per la piattaforma corrente. Per favore seleziona un’altra build, per esempio la raccomandata BOTD, a prova di nuovo.
+Causa del problema: {0}</value>
+  </data>
+  <data name="ThriveRunCanceled" xml:space="preserve">
+    <value>L’esecuzione di Thrive è stata cancellata </value>
+  </data>
+  <data name="PlayingUnsafeBuildWasCanceled" xml:space="preserve">
+    <value>L’esecuzione di una build non sicura è stata cancellata </value>
+  </data>
+  <data name="ThriveRunError" xml:space="preserve">
+    <value>L’esecuzione di Thrive è fallita causa il seguente errore: {0}</value>
+  </data>
+  <data name="NoBuildToPlayFound" xml:space="preserve">
+    <value>Nessuna DevBuild che soddisfa il tipo necessario e la piattaforma corrente è stata trovata</value>
+  </data>
+  <data name="DownloadingItem" xml:space="preserve">
+    <value>Downloading {0}</value>
+  </data>
+  <data name="DownloadError" xml:space="preserve">
+    <value>Il download è fallito a causa di {0}</value>
+  </data>
+  <data name="ExtractError" xml:space="preserve">
+    <value>Impossibile entrare un archivio per l’errore :{0}</value>
+  </data>
+  <data name="MissingThriveFolderError" xml:space="preserve">
+    <value>La cartella di Thrive dovrebbe esistere a {0} ma non è presente </value>
+  </data>
+  <data name="MissingThriveExecutableError" xml:space="preserve">
+    <value>Impossibile trovare l’eseguibile di Thrive nella cartella a {0}, per favore verifica i file di gioco o cancella la versione per ri-scaricarlo.</value>
+  </data>
+  <data name="VersionInstallationOrCheckFailed" xml:space="preserve">
+    <value>Impossibile installare la versione o controllare la versione installata, controlla sotto per dettagli.</value>
+  </data>
+  <data name="ThriveFolderPrepareFailed" xml:space="preserve">
+    <value>La preparazione della cartella di Thrive è fallita con l’errore: {0}</value>
+  </data>
+  <data name="DownloadProgressDisplay" xml:space="preserve">
+    <value>Scaricati {0} di {1} MiB</value>
+  </data>
+  <data name="ItemProgressDisplay" xml:space="preserve">
+    <value>Processati {0} di {1}</value>
+  </data>
+  <data name="DownloadingStateItemProgress" xml:space="preserve">
+    <value>Scaricando {0} a {1}</value>
+  </data>
+  <data name="VerifyingStateItemProgress" xml:space="preserve">
+    <value>Verificando l’integrità di {0}</value>
+  </data>
+  <data name="ExtractingStateItemProgress" xml:space="preserve">
+    <value>Estraendo {0}. Potrebbero volerci molti minuti per file grandi quindi per favore sii paziente.</value>
+  </data>
+  <data name="ProcessingStateItemProgress" xml:space="preserve">
+    <value>Processando {0}</value>
+  </data>
+  <data name="ThriveLaunchFailurePreventedAutoClose" xml:space="preserve">
+    <value>Errore: il processo figlio è già finito, la finestra del launcher non sarà chiusa</value>
+  </data>
+  <data name="TruncatedGameOutputWarning" xml:space="preserve">
+    <value>L’output è troppo lungo, è stato accorciato! Controlla il log file di Thrive per l’output completo.</value>
+  </data>
+  <data name="ThriveIsStarting" xml:space="preserve">
+    <value>Thrive si sta avviando. Log output (per il buffeting probabilmente non è in tempo reale): </value>
+  </data>
+  <data name="ReportCrashButton" xml:space="preserve">
+    <value>Report Crash</value>
+  </data>
+  <data name="ExtraThriveStartFlags" xml:space="preserve">
+    <value>Thrive è stato avviato con flags extra ed è stato passato come command line arguments al launcher , ciò potrebbe far comportare Thrive in un modo inaspettato: {0}</value>
+  </data>
+  <data name="StoreVersionExternalVersionsNote" xml:space="preserve">
+    <value>Questa scheda elenca le versioni installate esternamente. Questa è una versione dello store di Thrive che include una versione del gioco integrata (la più recente). Puoi attivare la visualizzazione delle versioni esterne disponibili nel menu a discesa di selezione della versione nelle opzioni del launcher. Una volta scaricate, tali versioni appariranno qui.</value>
+  </data>
+  <data name="DevBuildTypeSelectionHeading" xml:space="preserve">
+    <value>Il tipo di DevBuild da eseguire (quando l’esecuzione di una versione di DevBuild è selezionata)</value>
+  </data>
+  <data name="PlayUnsafeBuildTitle" xml:space="preserve">
+    <value>Eseguire DevBuild non sicure?</value>
+  </data>
+  <data name="PlayUnsafeBuildExplanation" xml:space="preserve">
+    <value>Le normali DevBuild vengono caricate automaticamente da un server CI con una chiave verificata. Queste build possono essere avviate solo dai membri del repository di Thrive. A meno che l'account di una di queste persone non venga compromesso (o che agisca in modo malevolo), le build sono sicure da giocare quanto le versioni ufficiali. Le DevBuild vengono accettate anche dalle pull request (PR), ma in questo caso vengono contrassegnate esplicitamente come non sicure (come la build attualmente selezionata), poiché la pull request potrebbe contenere ogni genere di codice dannoso.
+
+Se un membro del team di Thrive verifica che la PR è sicura, questo avviso scompare. In alternativa, puoi continuare se ritieni che questa build sia sicura. Prima di farlo, dovresti controllare la PR su GitHub per verificare che l'hash dell'ultimo commit corrisponda e che il job di build di ThriveDevCenter indichi di aver caricato una DevBuild con quell'hash. Inoltre, occorre controllare che la PR non modifichi alcuno script di build. Dopo aver eseguito questi controlli dovrebbe essere relativamente sicuro continuare; questo è lo stesso procedimento che i membri del team di Thrive usano per verificare le PR.</value>
+  </data>
+  <data name="AcceptUnsafeBuildButton" xml:space="preserve">
+    <value>Comprendo il rischio, esegui comunque</value>
+  </data>
+  <data name="FoundDevBuildToPlayInfo" xml:space="preserve">
+    <value>Trovata DevBuild da avviare: {0}, hash: {1}, è BOTD: {2}, ramo: {3}</value>
+  </data>
+  <data name="FoundDevBuildToPlayDescription" xml:space="preserve">
+    <value>Descrizione della build:
+{0}</value>
+  </data>
+  <data name="RehydrationFailed" xml:space="preserve">
+    <value>Reidratazione non riuscita a causa dell'errore: {0}</value>
+  </data>
+  <data name="RehydrationStarting" xml:space="preserve">
+    <value>Questa è una build disidratata. Iniziando la disidratazione.</value>
+  </data>
+  <data name="CopyLogWindowToClipboardToolTip" xml:space="preserve">
+    <value>Copia l'output del gioco negli appunti</value>
+  </data>
+  <data name="CrashReporterWindowTitle" xml:space="preserve">
+    <value>Crash reporter di Thrive </value>
+  </data>
+  <data name="ContinueReportingButton" xml:space="preserve">
+    <value>Continua il reporting</value>
+  </data>
+  <data name="CancelCreatingReportTitle" xml:space="preserve">
+    <value>Cancellare la creazione di un report?</value>
+  </data>
+  <data name="CancelCreatingReportExplanation" xml:space="preserve">
+    <value>Sei sicuro di voler annullare la creazione della segnalazione di arresto anomalo? Se non viene inviata alcuna segnalazione per un determinato bug, gli sviluppatori di Thrive potrebbero non venirne a conoscenza e non essere quindi in grado di risolverlo.</value>
+  </data>
+  <data name="ClearAllCrashesButton" xml:space="preserve">
+    <value>Elimina TUTTI i dump di arresto anomalo</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Invia</value>
+  </data>
+  <data name="SubmittingReportMessage" xml:space="preserve">
+    <value>Invio della segnalazione in corso. Attendi pazientemente: il caricamento potrebbe richiedere fino a qualche minuto...</value>
+  </data>
+  <data name="ErrorSubmittingReport" xml:space="preserve">
+    <value>Si è verificato un errore durante il tentativo di inviare la segnalazione di arresto anomalo. Verifica che i dati siano corretti oppure riprova più tardi se il problema riguarda il server. Tipo di errore:</value>
+  </data>
+  <data name="SubmittingReportExtraInfo" xml:space="preserve">
+    <value>Informazioni extra riguardo l’errore riscontrato: </value>
+  </data>
+  <data name="SuccessfulReportSubmitMessage" xml:space="preserve">
+    <value>La segnalazione è stata inviata correttamente. Grazie per il tuo contributo.</value>
+  </data>
+  <data name="ReportViewingPublicInfo" xml:space="preserve">
+    <value>Se la segnalazione è pubblica, puoi visualizzarla al seguente indirizzo:</value>
+  </data>
+  <data name="ReportDeleteInfo" xml:space="preserve">
+    <value>Se vuoi cancellare il tuo report, puoi farlo qui:</value>
+  </data>
+  <data name="ReporterEndMessage" xml:space="preserve">
+    <value>Ora puoi chiudere in sicurezza questo strumento di segnalazione, oppure attendere che questa finestra si chiuda automaticamente tra</value>
+  </data>
+  <data name="SecondsDisplayPlural" xml:space="preserve">
+    <value>{0} secondi </value>
+  </data>
+  <data name="SecondsDisplaySingular" xml:space="preserve">
+    <value>1 secondo</value>
+  </data>
+  <data name="StopAutoClose" xml:space="preserve">
+    <value>Cancellazione della chiusura</value>
+  </data>
+  <data name="AutoCloseStopped" xml:space="preserve">
+    <value>chiusura automatica cancellata </value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Copia negli appunti </value>
+  </data>
+  <data name="ShortTimeAgo" xml:space="preserve">
+    <value>{0} fa</value>
+  </data>
+  <data name="AtTime" xml:space="preserve">
+    <value>A {0}</value>
+  </data>
+  <data name="ViewFile" xml:space="preserve">
+    <value>Vedi</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Apri cartella</value>
+  </data>
+  <data name="IncludeInReport" xml:space="preserve">
+    <value>Includi:</value>
+  </data>
+  <data name="ActiveReportingInfo" xml:space="preserve">
+    <value>Riportando crash {0} a {1}</value>
+  </data>
+  <data name="CrashReportLogsSection" xml:space="preserve">
+    <value>Logs da includere </value>
+  </data>
+  <data name="CrashReportLogsSectionExplanation" xml:space="preserve">
+    <value>Mantieni inclusi i file di log se appartengono alla stessa sessione di gioco in cui si è verificato l'arresto anomalo, poiché possono aiutare a individuare e risolvere il problema. Puoi fare clic sul nome del file per aprirlo, oppure sul pulsante per visualizzare la cartella in cui si trova, così da consultarlo e modificarlo per rimuovere eventuali dati personali che desideri omettere. I file di log sono sempre visibili solo agli sviluppatori di Thrive e vengono condivisi con terze parti esclusivamente se necessario per rintracciare o risolvere il problema segnalato.</value>
+  </data>
+  <data name="CrashReportDescriptionField" xml:space="preserve">
+    <value>Descrivi cosa stavi facendo quando è avvenuto il crash (opzionale)</value>
+  </data>
+  <data name="CrashReportDescriptionFieldPlaceholder" xml:space="preserve">
+    <value>Descrizione del crash (opzionale)</value>
+  </data>
+  <data name="CrashReportEmailField" xml:space="preserve">
+    <value>La tua e-mail, se vuoi ricevere aggiornamenti riguardo questo report (opzionale)</value>
+  </data>
+  <data name="CrashReportEmailFieldPlaceholder" xml:space="preserve">
+    <value>Email (opzionale)</value>
+  </data>
+  <data name="CrashReportEmailFieldNotice" xml:space="preserve">
+    <value>La tua e-mail sarà visibile solo agli amministratori del ThriveDevCenter.</value>
+  </data>
+  <data name="CrashReportIsPublic" xml:space="preserve">
+    <value>Pubblica? Le segnalazioni pubbliche rendono visibili a tutti lo stack di chiamate dell'arresto anomalo e la descrizione. Le segnalazioni private sono visibili solo agli sviluppatori di Thrive.</value>
+  </data>
+  <data name="CrashReportSubmitAcceptConfirmation" xml:space="preserve">
+    <value>Accetto che le informazioni indicate in questo modulo, inclusi eventuali file allegati e il dump di arresto anomalo, insieme al mio indirizzo IP vengano salvate nel database degli arresti anomalo di Thrive. Inoltre, se questa segnalazione è pubblica, chiunque potrà leggere lo stack di chiamate dell'arresto anomalo e la descrizione.</value>
+  </data>
+  <data name="SelectCrashToReport" xml:space="preserve">
+    <value>Seleziona un crash da riportare cliccando il suo nome </value>
+  </data>
+  <data name="NoAvailableCrashesToReport" xml:space="preserve">
+    <value>Nessun crash riportato che può essere riportato</value>
+  </data>
+  <data name="CrashReportDeleteAfterSubmitting" xml:space="preserve">
+    <value>Elimina questo file di dump di arresto anomalo dopo la segnalazione (consigliato)</value>
+  </data>
+  <data name="CrashReportDeleteInfoEnabled" xml:space="preserve">
+    <value>Il file di dump di arresto anomalo verrà eliminato automaticamente quando la segnalazione sarà stata inviata correttamente</value>
+  </data>
+  <data name="CrashReportWarningAboutOldFile" xml:space="preserve">
+    <value>L'arresto anomalo selezionato è avvenuto diverso tempo fa. Di conseguenza, potrebbe non essere correlato agli ultimi file di log o all'output del gioco salvati dal launcher. Controlla attentamente di star segnalando l'arresto anomalo corretto e i relativi file di log.</value>
+  </data>
+  <data name="CrashReportExtremelyOldCrash" xml:space="preserve">
+    <value>L'arresto anomalo selezionato È MOLTO DATATO! Risale a {0} giorni fa. Di conseguenza, probabilmente non è utile e potrebbe essere rifiutato. Pertanto, ti preghiamo di non segnalare questo arresto anomalo a meno che tu non sia assolutamente certo che i file di log corrispondano a questo evento e che si tratti ancora di una versione rilevante di Thrive.</value>
+  </data>
+  <data name="CrashReportIncludeLauncherOutput" xml:space="preserve">
+    <value>Includi l'output del gioco come mostrato nel popup del gioco attualmente in esecuzione nel launcher (consigliato quando si segnala un arresto anomalo avvenuto nell'ultima sessione di gioco)</value>
+  </data>
+  <data name="ReportSubmitErrorTooManyRequests" xml:space="preserve">
+    <value>L'invio della segnalazione non è riuscito a causa di troppe richieste recenti dal tuo indirizzo IP; attendi fino a un'ora e riprova</value>
+  </data>
+  <data name="ReportSubmitErrorServerError" xml:space="preserve">
+    <value>L'invio della segnalazione non è riuscito a causa di un problema del server; attendi un po' di tempo e riprova. Se il problema persiste, faccelo sapere.</value>
+  </data>
+  <data name="ReportSubmitErrorBadRequest" xml:space="preserve">
+    <value>L'invio della segnalazione non è riuscito a causa di informazioni errate inserite nel modulo di segnalazione dell'arresto anomalo; ricontrolla le informazioni che stai tentando di inviare e riprova</value>
+  </data>
+  <data name="ReportSubmitErrorNetworkError" xml:space="preserve">
+    <value>L'invio della segnalazione non è riuscito a causa di un problema di rete; controlla la tua connessione a Internet e riprova tra qualche minuto</value>
+  </data>
+  <data name="ReportSubmitErrorUnknown" xml:space="preserve">
+    <value>L’invio della segnalazione è fallito a causa di un errore sconosciuto, per favore riprova più tardi </value>
+  </data>
+  <data name="ReportsNotBeingAccepted" xml:space="preserve">
+    <value>Poiché le ultime versioni di Thrive non sono attualmente in grado di generare dump di arresto anomalo, eventuali dump di arresto anomalo non sono utili e pertanto abbiamo disabilitato la loro ricezione. Di conseguenza, l'invio di qualsiasi segnalazione di arresto anomalo non riuscirà!</value>
+  </data>
+  <data name="LauncherOptionShowExternalVersions" xml:space="preserve">
+    <value>Mostra versioni esterne di Thrive che necessitano di download separati per giocare</value>
+  </data>
+  <data name="PerformingAutoUpdateTitle" xml:space="preserve">
+    <value>Aggiornando il launcher </value>
+  </data>
+  <data name="QuitLauncherButton" xml:space="preserve">
+    <value>Esci ora dal launcher</value>
+  </data>
+  <data name="ExitTheLauncher" xml:space="preserve">
+    <value>Esci dal launcher</value>
+  </data>
+  <data name="StartedAutoUpdateExplanation" xml:space="preserve">
+    <value>Attualmente il launcher sta scaricando e installando un aggiornamento, si prega di aspettare. L’updater è scaricato potrebbe aprire una nuova finestra che richiede l’interazione con l’utente per completare l’aggiornamento. </value>
+  </data>
+  <data name="LauncherVersionUpdateDescription" xml:space="preserve">
+    <value>Aggiornando il launcher alla versione {0} (versione corrente: {1})</value>
+  </data>
+  <data name="AutoUpdateError" xml:space="preserve">
+    <value>Errore dell’auto-update</value>
+  </data>
+  <data name="AutoUpdateMissingChannel" xml:space="preserve">
+    <value>Impossibile ritentare un aggiornamento poiché questo tipo di launcher non ha associato un tipo di canale di aggiornamento </value>
+  </data>
+  <data name="RetryingAutoUpdate" xml:space="preserve">
+    <value>Riprovando l’auto-update…</value>
+  </data>
+  <data name="AutoUpdateRetryFailed" xml:space="preserve">
+    <value>Il nuovo tentativo di aggiornamento automatico non è riuscito. Puoi ignorare l'errore relativo all'eliminazione dei file di aggiornamento automatico esistenti, così il launcher riproverà al prossimo riavvio.</value>
+  </data>
+  <data name="AutoUpdateSucceededMessage" xml:space="preserve">
+    <value>L'aggiornamento automatico dovrebbe essere partito. Ora, o tra qualche secondo, dovresti vedere aprirsi una nuova finestra per l'updater. Il launcher deve essere chiuso affinché l'aggiornamento possa completarsi. Puoi chiudere il launcher manualmente oppure attendere la chiusura automatica tra</value>
+  </data>
+  <data name="IgnoreFailure" xml:space="preserve">
+    <value>Ignora errore</value>
+  </data>
+  <data name="AutoUpdatingFailedExplanation" xml:space="preserve">
+    <value>L'aggiornamento automatico del launcher non è riuscito. Il problema è probabilmente dovuto al fatto che il programma di installazione dell'aggiornamento non è stato eseguito correttamente. Puoi riprovare a eseguire un updater cliccando sul suo nome qui sotto. In alternativa, puoi premere il pulsante qui sotto per aprire la cartella in cui si trova il primo updater, così potrai eseguire manualmente l'installer (facci sapere se questo ti è stato d'aiuto).
+
+Puoi ignorare l'errore per eliminare i file dell'updater scaricati e riprovare l'aggiornamento al prossimo riavvio del launcher.
+
+Se qui sotto non è elencato alcun file, il download dell'aggiornamento non è riuscito e non può essere ritentato senza riavviare il launcher.</value>
+  </data>
+  <data name="ViewFirstAutoUpdaterFolder" xml:space="preserve">
+    <value>Apri la cartella dove è allocato il primo updater</value>
+  </data>
+  <data name="AutoUpdateFailedTitle" xml:space="preserve">
+    <value>Aggiornamento del launcher fallito</value>
+  </data>
+  <data name="CannotSubmitExceptionReportYet" xml:space="preserve">
+    <value>Il crash reporter non supporta ancora la segnalazione dei crash causati da eccezioni non gestite. Usa il pulsante di copia qui sotto per copiare il report negli appunti, poi inviacelo manualmente.</value>
+  </data>
+  <data name="ThriveRunRetryStarting" xml:space="preserve">
+    <value>Non è stato rilevato che Thrive si sia avviato correttamente. Verrà fatto un nuovo tentativo di avvio di Thrive, tentativo numero: {0}</value>
+  </data>
+  <data name="LauncherOptionShowLatestBetaVersion" xml:space="preserve">
+    <value>Mostra la più recente versione beta disponibile di Thrive nel selezionatore di versioni ( se disponibili)</value>
+  </data>
+  <data name="LauncherOptionShowAllBetaVersions" xml:space="preserve">
+    <value>Mostra tutte le versioni beta esistenti di Thrive </value>
+  </data>
+  <data name="Embedded7ZipLicenseTitle" xml:space="preserve">
+    <value>Il launcher include alcuni strumenti integrati. Si tratta di eseguibili separati che il launcher richiama come programmi da riga di comando. Licenza di 7-Zip:</value>
+  </data>
+  <data name="EmbeddedPckToolLicenseTitle" xml:space="preserve">
+    <value>Licenza di godotpcktool incluso nel launcher e licenze delle librerie che utilizza:</value>
+  </data>
+  <data name="LauncherOptionAutoRestartThrive" xml:space="preserve">
+    <value>Riesegui automaticamente Thrive se inizializzarlo non va a buon fine </value>
+  </data>
+  <data name="RequiresLatestBetaShowingEnabled" xml:space="preserve">
+    <value>Questa opzione può solamente essere attivata quando è già stata precedentemente attivata la modalità che mostra la più recente versione beta </value>
+  </data>
+  <data name="RequiresExternalVersionsEnabled" xml:space="preserve">
+    <value>Questa opzione richiede che il download di versioni esterne sia abilitato</value>
+  </data>
+  <data name="ForgetLastPlayedVersion" xml:space="preserve">
+    <value>Dimentica l'ultima versione giocata</value>
+  </data>
+  <data name="ForgetLastPlayedVersionToolTip" xml:space="preserve">
+    <value>Cancella l'ultima selezione memorizzata nel selettore di versione di Thrive. Può aiutare a far funzionare di nuovo la modalità seamless se si rifiuta di partire.</value>
+  </data>
+  <data name="InvalidVersionInfoLoadedTitle" xml:space="preserve">
+    <value>La versione di informazioni caricata non è valida </value>
+  </data>
+  <data name="LatestVersionParsingFailed" xml:space="preserve">
+    <value>Non è stato possibile analizzare le informazioni sull'ultima versione disponibile del launcher. Le notifiche di nuove versioni del launcher e l'aggiornamento automatico non funzioneranno.</value>
+  </data>
+  <data name="CrashDumpsDetectedAdvice" xml:space="preserve">
+    <value>Sono stati rilevati dei crash dump, ma potrebbero risalire a un'esecuzione precedente di Thrive (controlla prima di inviare una segnalazione). Per non ricevere più notifiche sui crash dump, apri il reporter e cancella i crash dump.</value>
+  </data>
+  <data name="FileSystemErrorTitle" xml:space="preserve">
+    <value>Errore di accesso ai file </value>
+  </data>
+  <data name="CPUFeatureWarningTitle" xml:space="preserve">
+    <value>Rilevata CPU priva delle funzionalità richieste</value>
+  </data>
+  <data name="CPUFeatureWarning" xml:space="preserve">
+    <value>Thrive richiede come minimo una CPU con SSE 4.2 e 4.1 per funzionare. Si tratta di un requisito molto più basso rispetto ai nostri requisiti di sistema minimi ufficiali. Per un'esperienza ottimale consigliamo una CPU con istruzioni AVX 2 disponibili.
+
+La tua CPU è stata rilevata come priva di queste estensioni del set di istruzioni SSE richieste. Per questo motivo è improbabile che il gioco funzioni. Tuttavia, puoi ignorare questo avviso e provare comunque a giocare, ma ti preghiamo di non segnalare eventuali crash o mancati avvii del gioco, perché è estremamente probabile che dipendano da una CPU troppo vecchia.
+
+Se vedi questo avviso per errore, la tua CPU soddisfa i requisiti minimi e puoi comunque giocare a Thrive, faccelo sapere indicandoci quale CPU hai, così potremo migliorare questo rilevamento delle funzionalità.</value>
+  </data>
+  <data name="NativeMenuPlayThrive" xml:space="preserve">
+    <value>Gioca a Thrive</value>
+  </data>
+  <data name="NativeMenuAbout" xml:space="preserve">
+    <value>Riguardo il launcher di Thrive </value>
+  </data>
+  <data name="NativeMenuPreferences" xml:space="preserve">
+    <value>Preferenze…</value>
+  </data>
+  <data name="GlobalMemoryFailedWarning" xml:space="preserve">
+    <value>Potrebbero esserci più istanze del launcher aperte. Allocazione della memoria globale non riuscita.</value>
+  </data>
+  <data name="UseLibgccPreload" xml:space="preserve">
+    <value>Usa LD_PRELOAD per libgcc</value>
+  </data>
+  <data name="LibgccPreloadExplanation" xml:space="preserve">
+    <value>Attivando questa opzione, libgcc viene caricata come preload e questo può far funzionare con Thrive su Linux le mod in C# basate su Harmony.</value>
+  </data>
+  <data name="LibgccCustomPath" xml:space="preserve">
+    <value>Percorso personalizzato libgcc (lascia vuoto per auto rilevamento):</value>
+  </data>
 </root>
